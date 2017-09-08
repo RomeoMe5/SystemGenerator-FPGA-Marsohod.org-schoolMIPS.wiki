@@ -6,7 +6,7 @@
 * [TypeScript](http://www.typescriptlang.org/) - superset of JS, which add types
 
 Иные варианты технологического стека для разработки кроссплатформенных настольных приложений:
-* [QT]() - 
-* [Kivy]() - 
-* [NW.js]() - 
-* Java - 
+* [QT](https://www.qt.io/) - (С++)
+* [Kivy](https://kivy.org/#home) - (Python)
+* [NW.js](https://nwjs.io/) - (HTML/CSS/JS)
+* [Java](https://www.java.com/en/)
