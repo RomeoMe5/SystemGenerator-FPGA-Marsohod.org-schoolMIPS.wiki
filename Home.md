@@ -4,6 +4,7 @@
 Базовые ссылки:
 * [Electron](https://electron.atom.io/) - web framework for cross platform desktop applications (HTML/CSS/JS)
 * [TypeScript](http://www.typescriptlang.org/) - superset of JS, which add types
+* [TypeScript Documentation](https://www.typescriptlang.org/docs/home.html) - TypeScript documentation
 
 Иные варианты технологического стека для разработки кроссплатформенных настольных приложений:
 * [QT](https://www.qt.io/) - (С++)
