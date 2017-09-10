@@ -5,7 +5,7 @@
 * [[Electron|https://electron.atom.io/]] - web framework for cross platform desktop applications (HTML/CSS/JS)
 * [[TypeScript|http://www.typescriptlang.org/]] - superset of JS, which add types
 * [[TypeScript Documentation|https://www.typescriptlang.org/docs/home.html]] - TypeScript documentation
-* [[https://code.visualstudio.com/docs]] - VS Code documentation
+* [[VS Code|https://code.visualstudio.com/docs]] - VS Code documentation
 
 Иные варианты технологического стека для разработки кроссплатформенных настольных приложений:
 * [[Meteor|https://www.meteor.com/]] - кстати, очень неплохой вариант. Возможно, стоит сделать на нем (HTML/CSS/JS)
