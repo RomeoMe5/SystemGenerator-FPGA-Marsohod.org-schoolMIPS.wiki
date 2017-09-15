@@ -7,6 +7,7 @@
 * [[TypeScript Documentation|https://www.typescriptlang.org/docs/home.html]] - TypeScript documentation
 * [[VS Code|https://code.visualstudio.com/docs]] - VS Code documentation
 * [[Основы синтаксиса TypeScript(Хабр)|https://habrahabr.ru/company/nixsolutions/blog/301002/]] - article about TypeScript syntax on habrahabr
+* [[Electron Forge + React(Typescript)|https://electronforge.io/templates]] - used technology stack
 
 **Verilog Hardware Description Language**
 * [[Wiki|https://en.wikipedia.org/wiki/Verilog]] - page on Wikipedia dedicated to Verilog HDL.
