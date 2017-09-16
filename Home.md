@@ -14,7 +14,13 @@
 * [[Verilog HDL tutorial|http://www.ece.eng.wayne.edu/~sjiang/ECE2610-winter-11/Verilog%20tutorial.pdf]] - pdf file with presentation-like basic description of language.
 * [[Verilog|http://vol.verilog.com/VOL/main.htm]] - довольно полный и подробный учебник. Одно но - *это долбаный, мать его, SPA без GET запросов и с pop-up дополнениями к основному материалу*.
 
-*Иные варианты технологического стека для разработки кроссплатформенных настольных приложений**
+**Front-end**
+* [[React|https://facebook.github.io/react/]]
+* [[Vue.js|https://vuejs.org/v2/guide/]]
+* [[Angular|https://angular.io/]]
+* [[Angular OLD|https://angularjs.org/]]
+
+**Иные варианты технологического стека для разработки кроссплатформенных настольных приложений**
 * [[Meteor|https://www.meteor.com/]] - кстати, очень неплохой вариант. Возможно, стоит сделать на нем (HTML/CSS/JS)
 * [[QT|https://www.qt.io/]] - (С++)
 * [[Kivy|https://kivy.org/#home]] - (Python)
