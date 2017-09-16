@@ -5,7 +5,6 @@
 * [[Electron|https://electron.atom.io/]] - web framework for cross platform desktop applications (HTML/CSS/JS)
 * [[TypeScript|http://www.typescriptlang.org/]] - superset of JS, which add types
 * [[TypeScript Documentation|https://www.typescriptlang.org/docs/home.html]] - TypeScript documentation
-* [[VS Code|https://code.visualstudio.com/docs]] - VS Code documentation
 * [[Основы синтаксиса TypeScript(Хабр)|https://habrahabr.ru/company/nixsolutions/blog/301002/]] - article about TypeScript syntax on habrahabr
 * [[Electron Forge + React(Typescript)|https://electronforge.io/templates]] - used technology stack
 
