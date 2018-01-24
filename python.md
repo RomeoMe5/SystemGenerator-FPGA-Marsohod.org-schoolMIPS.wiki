@@ -1,0 +1,5 @@
+# GUI [[overview|https://www.pythoncentral.io/introduction-python-gui-development/]]
+* [[Kivy|https://kivy.org/#home]]: [[Intro|https://kivy.org/docs/gettingstarted/intro.html]]
+* [[PyQT|https://wiki.python.org/moin/PyQt]]: [[PyQT5|http://pyqt.sourceforge.net/Docs/PyQt5/]] one more [[site|https://www.riverbankcomputing.com/software/pyqt/intro]]
+* [[TkInter|https://wiki.python.org/moin/TkInter]]
+* [[wxPython|https://wxpython.org/]]
